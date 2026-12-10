@@ -19,7 +19,7 @@
     display: block;
     width: 250px;
     height: 3px;
-    background: linear-gradient(#b6f829, #67dd0a);
+    background: linear-gradient(#3e29f8, #0a0ddd);
     position: absolute;
     gap: 10px 20px;
 }
